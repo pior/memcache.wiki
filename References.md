@@ -1,7 +1,7 @@
 ## Memcache client implementations
 
 - https://github.com/bradfitz/gomemcache/
-
+- https://github.com/grafana/gomemcache/
 - https://github.com/thanos-io/thanos/blob/main/pkg/cacheutil/memcached_client.go
 
 Robust projects building high-level client:
