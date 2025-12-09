@@ -12,6 +12,8 @@ Robust projects building high-level client:
 
 ## Other
 
+- https://leapcell.medium.com/the-art-of-resource-pooling-in-go-a41e65f24a7f
+- https://go.dev/doc/database/manage-connections
 - https://www.reddit.com/r/golang/comments/1p8n0y2/go_pooling_strategies_syncpool_vs_generics_vs/
 
 
